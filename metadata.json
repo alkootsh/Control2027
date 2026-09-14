@@ -1,0 +1,7 @@
+{
+  "name": "نظام الإدارة المدرسية الشامل",
+  "description": "منظومة متكاملة لإدارة المدارس تشمل شؤون الطلاب، الكنترول، الجداول المدرسية، الحضور والغياب، والتقارير الذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
